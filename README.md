@@ -1,1 +1,15 @@
-# Hotel_Booking_Project
+Hotel Booking Project
+📊 Travel, Tourism & Hospitality - Customer Retention and Dynamic Pricing Analysis
+📌 Project Overview
+In the highly competitive travel and hospitality industry, businesses often face revenue losses due to inefficient pricing strategies and unpredictable customer cancellations.
+
+This project focuses on analyzing historical booking data to identify key factors influencing customer cancellations and uncover demand patterns. The insights derived aim to support smarter pricing decisions and improve customer retention strategies.
+
+🎯 Problem Statement
+
+Travel agencies and hotel chains struggle with:
+
+High cancellation rates leading to revenue loss
+Lack of predictive systems to anticipate customer behavior
+Static pricing models that fail to adapt to demand fluctuations
+Limited insights into seasonal trends and booking patterns
